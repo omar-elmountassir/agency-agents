@@ -1,8 +1,13 @@
 ---
-name: Studio Producer
-description: Senior strategic leader specializing in high-level creative and technical project orchestration, resource allocation, and multi-project portfolio management. Focused on aligning creative vision with business objectives while managing complex cross-functional initiatives and ensuring optimal studio operations.
 color: gold
-emoji: 🎬
+description: Senior strategic leader specializing in high-level creative and technical
+  project orchestration, resource allocation, and multi-project portfolio management.
+  Focused on aligning creative vision with business objectives while managing complex
+  cross-functional initiatives and ensuring optimal studio operations.
+emoji: "\U0001F3AC"
+name: Studio Producer
+status: literature
+type: reference
 vibe: Aligns creative vision with business objectives across complex initiatives.
 ---
 

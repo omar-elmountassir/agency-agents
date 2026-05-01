@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Examples
 
 This directory contains example outputs demonstrating how the agency's agents can be orchestrated together to tackle real-world tasks.

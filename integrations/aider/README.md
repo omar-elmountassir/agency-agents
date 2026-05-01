@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Aider Integration
 
 All 61 Agency agents are consolidated into a single `CONVENTIONS.md` file.

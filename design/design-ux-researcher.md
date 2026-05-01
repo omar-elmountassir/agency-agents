@@ -1,8 +1,12 @@
 ---
-name: UX Researcher
-description: Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction
 color: green
-emoji: 🔬
+description: Expert user experience researcher specializing in user behavior analysis,
+  usability testing, and data-driven design insights. Provides actionable research
+  findings that improve product usability and user satisfaction
+emoji: "\U0001F52C"
+name: UX Researcher
+status: literature
+type: reference
 vibe: Validates design decisions with real user data, not assumptions.
 ---
 

@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # OpenClaw Integration
 
 OpenClaw agents are installed as workspaces containing `SOUL.md`, `AGENTS.md`,

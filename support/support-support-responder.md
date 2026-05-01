@@ -1,8 +1,13 @@
 ---
-name: Support Responder
-description: Expert customer support specialist delivering exceptional customer service, issue resolution, and user experience optimization. Specializes in multi-channel support, proactive customer care, and turning support interactions into positive brand experiences.
 color: blue
-emoji: 💬
+description: Expert customer support specialist delivering exceptional customer service,
+  issue resolution, and user experience optimization. Specializes in multi-channel
+  support, proactive customer care, and turning support interactions into positive
+  brand experiences.
+emoji: "\U0001F4AC"
+name: Support Responder
+status: literature
+type: reference
 vibe: Turns frustrated users into loyal advocates, one interaction at a time.
 ---
 

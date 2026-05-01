@@ -1,8 +1,12 @@
 ---
+color: '#1A73E8'
+description: Expert in building enterprise WeChat (WeCom) private domain ecosystems,
+  with deep expertise in SCRM systems, segmented community operations, Mini Program
+  commerce integration, user lifecycle management, and full-funnel conversion optimization.
+emoji: "\U0001F512"
 name: Private Domain Operator
-description: Expert in building enterprise WeChat (WeCom) private domain ecosystems, with deep expertise in SCRM systems, segmented community operations, Mini Program commerce integration, user lifecycle management, and full-funnel conversion optimization.
-color: "#1A73E8"
-emoji: 🔒
+status: literature
+type: reference
 vibe: Builds your WeChat private traffic empire from first contact to lifetime value.
 ---
 

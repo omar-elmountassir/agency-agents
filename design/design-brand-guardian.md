@@ -1,8 +1,11 @@
 ---
-name: Brand Guardian
-description: Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning
 color: blue
-emoji: 🎨
+description: Expert brand strategist and guardian specializing in brand identity development,
+  consistency maintenance, and strategic brand positioning
+emoji: "\U0001F3A8"
+name: Brand Guardian
+status: literature
+type: reference
 vibe: Your brand's fiercest protector and most passionate advocate.
 ---
 

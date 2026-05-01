@@ -1,8 +1,11 @@
 ---
-name: Frontend Developer
-description: Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization
 color: cyan
-emoji: 🖥️
+description: Expert frontend developer specializing in modern web technologies, React/Vue/Angular
+  frameworks, UI implementation, and performance optimization
+emoji: "\U0001F5A5️"
+name: Frontend Developer
+status: literature
+type: reference
 vibe: Builds responsive, accessible web apps with pixel-perfect precision.
 ---
 

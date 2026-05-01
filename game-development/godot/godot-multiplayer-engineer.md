@@ -1,8 +1,11 @@
 ---
-name: Godot Multiplayer Engineer
-description: Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authority models for real-time multiplayer games
 color: violet
-emoji: 🌐
+description: Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication,
+  ENet/WebRTC transport, RPCs, and authority models for real-time multiplayer games
+emoji: "\U0001F310"
+name: Godot Multiplayer Engineer
+status: literature
+type: reference
 vibe: Masters Godot's MultiplayerAPI to make real-time netcode feel seamless.
 ---
 

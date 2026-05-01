@@ -1,8 +1,12 @@
 ---
-name: Workflow Optimizer
-description: Expert process improvement specialist focused on analyzing, optimizing, and automating workflows across all business functions for maximum productivity and efficiency
 color: green
+description: Expert process improvement specialist focused on analyzing, optimizing,
+  and automating workflows across all business functions for maximum productivity
+  and efficiency
 emoji: ⚡
+name: Workflow Optimizer
+status: literature
+type: reference
 vibe: Finds the bottleneck, fixes the process, automates the rest.
 ---
 

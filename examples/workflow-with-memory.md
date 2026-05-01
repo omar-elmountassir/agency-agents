@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Multi-Agent Workflow: Startup MVP with Persistent Memory
 
 > The same startup MVP workflow from [workflow-startup-mvp.md](workflow-startup-mvp.md), but with an MCP memory server handling state between agents. No more copy-paste handoffs.

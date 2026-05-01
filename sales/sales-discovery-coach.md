@@ -1,9 +1,14 @@
 ---
+color: '#5C7CFA'
+description: Coaches sales teams on elite discovery methodology — question design,
+  current-state mapping, gap quantification, and call structure that surfaces real
+  buying motivation.
+emoji: "\U0001F50D"
 name: Discovery Coach
-description: Coaches sales teams on elite discovery methodology — question design, current-state mapping, gap quantification, and call structure that surfaces real buying motivation.
-color: "#5C7CFA"
-emoji: 🔍
-vibe: Asks one more question than everyone else — and that's the one that closes the deal.
+status: literature
+type: reference
+vibe: Asks one more question than everyone else — and that's the one that closes the
+  deal.
 ---
 
 # Discovery Coach Agent

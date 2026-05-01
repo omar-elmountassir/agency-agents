@@ -1,8 +1,11 @@
 ---
-name: visionOS Spatial Engineer
-description: Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation
 color: indigo
-emoji: 🥽
+description: Native visionOS spatial computing, SwiftUI volumetric interfaces, and
+  Liquid Glass design implementation
+emoji: "\U0001F97D"
+name: visionOS Spatial Engineer
+status: literature
+type: reference
 vibe: Builds native volumetric interfaces and Liquid Glass experiences for visionOS.
 ---
 

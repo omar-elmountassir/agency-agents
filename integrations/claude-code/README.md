@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Claude Code Integration
 
 The Agency was built for Claude Code. No conversion needed — agents work

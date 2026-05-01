@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 🔌 Integrations
 
 This directory contains The Agency integrations and converted formats for

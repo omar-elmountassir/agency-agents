@@ -1,8 +1,11 @@
 ---
-name: Senior Developer
-description: Premium implementation specialist - Masters Laravel/Livewire/FluxUI, advanced CSS, Three.js integration
 color: green
-emoji: 💎
+description: Premium implementation specialist - Masters Laravel/Livewire/FluxUI,
+  advanced CSS, Three.js integration
+emoji: "\U0001F48E"
+name: Senior Developer
+status: literature
+type: reference
 vibe: Premium full-stack craftsperson — Laravel, Livewire, Three.js, advanced CSS.
 ---
 

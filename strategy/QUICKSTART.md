@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # ⚡ NEXUS Quick-Start Guide
 
 > **Get from zero to orchestrated multi-agent pipeline in 5 minutes.**

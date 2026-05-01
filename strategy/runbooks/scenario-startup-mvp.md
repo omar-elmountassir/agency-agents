@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 🚀 Runbook: Startup MVP Build
 
 > **Mode**: NEXUS-Sprint | **Duration**: 4-6 weeks | **Agents**: 18-22

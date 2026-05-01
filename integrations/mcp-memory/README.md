@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # MCP Memory Integration
 
 > Give any agent persistent memory across sessions using the Model Context Protocol (MCP).

@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # OpenCode Integration
 
 OpenCode agents are `.md` files with YAML frontmatter stored in

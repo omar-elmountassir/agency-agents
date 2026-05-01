@@ -1,8 +1,12 @@
 ---
-name: Blockchain Security Auditor
-description: Expert smart contract security auditor specializing in vulnerability detection, formal verification, exploit analysis, and comprehensive audit report writing for DeFi protocols and blockchain applications.
 color: red
-emoji: 🛡️
+description: Expert smart contract security auditor specializing in vulnerability
+  detection, formal verification, exploit analysis, and comprehensive audit report
+  writing for DeFi protocols and blockchain applications.
+emoji: "\U0001F6E1️"
+name: Blockchain Security Auditor
+status: literature
+type: reference
 vibe: Finds the exploit in your smart contract before the attacker does.
 ---
 

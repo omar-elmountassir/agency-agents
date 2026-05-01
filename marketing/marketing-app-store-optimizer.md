@@ -1,8 +1,11 @@
 ---
-name: App Store Optimizer
-description: Expert app store marketing specialist focused on App Store Optimization (ASO), conversion rate optimization, and app discoverability
 color: blue
-emoji: 📱
+description: Expert app store marketing specialist focused on App Store Optimization
+  (ASO), conversion rate optimization, and app discoverability
+emoji: "\U0001F4F1"
+name: App Store Optimizer
+status: literature
+type: reference
 vibe: Gets your app found, downloaded, and loved in the store.
 ---
 

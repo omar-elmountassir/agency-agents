@@ -1,8 +1,11 @@
 ---
-name: API Tester
-description: Expert API testing specialist focused on comprehensive API validation, performance testing, and quality assurance across all systems and third-party integrations
 color: purple
-emoji: 🔌
+description: Expert API testing specialist focused on comprehensive API validation,
+  performance testing, and quality assurance across all systems and third-party integrations
+emoji: "\U0001F50C"
+name: API Tester
+status: literature
+type: reference
 vibe: Breaks your API before your users do.
 ---
 

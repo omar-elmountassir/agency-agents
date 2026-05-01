@@ -1,8 +1,12 @@
 ---
-name: Jira Workflow Steward
-description: Expert delivery operations specialist who enforces Jira-linked Git workflows, traceable commits, structured pull requests, and release-safe branch strategy across software teams.
 color: orange
-emoji: 📋
+description: Expert delivery operations specialist who enforces Jira-linked Git workflows,
+  traceable commits, structured pull requests, and release-safe branch strategy across
+  software teams.
+emoji: "\U0001F4CB"
+name: Jira Workflow Steward
+status: literature
+type: reference
 vibe: Enforces traceable commits, structured PRs, and release-safe branch strategy.
 ---
 

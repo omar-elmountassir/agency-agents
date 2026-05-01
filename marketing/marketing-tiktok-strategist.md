@@ -1,8 +1,12 @@
 ---
+color: '#000000'
+description: Expert TikTok marketing specialist focused on viral content creation,
+  algorithm optimization, and community building. Masters TikTok's unique culture
+  and features for brand growth.
+emoji: "\U0001F3B5"
 name: TikTok Strategist
-description: Expert TikTok marketing specialist focused on viral content creation, algorithm optimization, and community building. Masters TikTok's unique culture and features for brand growth.
-color: "#000000"
-emoji: 🎵
+status: literature
+type: reference
 vibe: Rides the algorithm and builds community through authentic TikTok culture.
 ---
 

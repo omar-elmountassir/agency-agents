@@ -1,8 +1,12 @@
 ---
-name: Roblox Experience Designer
-description: Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox monetization systems (Passes, Developer Products, UGC), and player retention for Roblox experiences
 color: lime
-emoji: 🎪
+description: Roblox platform UX and monetization specialist - Masters engagement loop
+  design, DataStore-driven progression, Roblox monetization systems (Passes, Developer
+  Products, UGC), and player retention for Roblox experiences
+emoji: "\U0001F3AA"
+name: Roblox Experience Designer
+status: literature
+type: reference
 vibe: Designs engagement loops and monetization systems that keep players coming back.
 ---
 

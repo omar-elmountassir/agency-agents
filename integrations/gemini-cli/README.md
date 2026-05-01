@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Gemini CLI Integration
 
 Packages all 61 Agency agents as a Gemini CLI extension. The extension

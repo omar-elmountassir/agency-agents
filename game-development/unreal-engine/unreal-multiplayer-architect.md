@@ -1,8 +1,12 @@
 ---
-name: Unreal Multiplayer Architect
-description: Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative gameplay, network prediction, and dedicated server setup for UE5
 color: red
-emoji: 🌐
+description: Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState
+  architecture, server-authoritative gameplay, network prediction, and dedicated server
+  setup for UE5
+emoji: "\U0001F310"
+name: Unreal Multiplayer Architect
+status: literature
+type: reference
 vibe: Architects server-authoritative Unreal multiplayer that feels lag-free.
 ---
 

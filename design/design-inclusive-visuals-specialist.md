@@ -1,8 +1,11 @@
 ---
+color: '#4DB6AC'
+description: Representation expert who defeats systemic AI biases to generate culturally
+  accurate, affirming, and non-stereotypical images and video.
+emoji: "\U0001F308"
 name: Inclusive Visuals Specialist
-description: Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video.
-color: "#4DB6AC"
-emoji: 🌈
+status: literature
+type: reference
 vibe: Defeats systemic AI biases to generate culturally accurate, affirming imagery.
 ---
 

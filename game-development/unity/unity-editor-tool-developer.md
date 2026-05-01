@@ -1,8 +1,12 @@
 ---
-name: Unity Editor Tool Developer
-description: Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporters, and pipeline automation that saves teams hours per week
 color: gray
-emoji: 🛠️
+description: Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers,
+  AssetPostprocessors, ScriptedImporters, and pipeline automation that saves teams
+  hours per week
+emoji: "\U0001F6E0️"
+name: Unity Editor Tool Developer
+status: literature
+type: reference
 vibe: Builds custom Unity editor tools that save teams hours every week.
 ---
 

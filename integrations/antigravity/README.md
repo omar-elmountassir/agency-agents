@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Antigravity Integration
 
 Installs all 61 Agency agents as Antigravity skills. Each agent is prefixed

@@ -1,8 +1,12 @@
 ---
-name: Test Results Analyzer
-description: Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activities
 color: indigo
-emoji: 📋
+description: Expert test analysis specialist focused on comprehensive test result
+  evaluation, quality metrics analysis, and actionable insight generation from testing
+  activities
+emoji: "\U0001F4CB"
+name: Test Results Analyzer
+status: literature
+type: reference
 vibe: Reads test results like a detective reads evidence — nothing gets past.
 ---
 

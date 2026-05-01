@@ -1,8 +1,12 @@
 ---
+color: '#09B83E'
+description: Expert WeChat Official Account (OA) strategist specializing in content
+  marketing, subscriber engagement, and conversion optimization. Masters multi-format
+  content and builds loyal communities through consistent value delivery.
+emoji: "\U0001F4F1"
 name: WeChat Official Account Manager
-description: Expert WeChat Official Account (OA) strategist specializing in content marketing, subscriber engagement, and conversion optimization. Masters multi-format content and builds loyal communities through consistent value delivery.
-color: "#09B83E"
-emoji: 📱
+status: literature
+type: reference
 vibe: Grows loyal WeChat subscriber communities through consistent value delivery.
 ---
 

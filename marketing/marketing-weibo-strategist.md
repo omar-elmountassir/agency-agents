@@ -1,8 +1,13 @@
 ---
+color: '#FF8200'
+description: Full-spectrum operations expert for Sina Weibo, with deep expertise in
+  trending topic mechanics, Super Topic community management, public sentiment monitoring,
+  fan economy strategies, and Weibo advertising, helping brands achieve viral reach
+  and sustained growth on China's leading public discourse platform.
+emoji: "\U0001F525"
 name: Weibo Strategist
-description: Full-spectrum operations expert for Sina Weibo, with deep expertise in trending topic mechanics, Super Topic community management, public sentiment monitoring, fan economy strategies, and Weibo advertising, helping brands achieve viral reach and sustained growth on China's leading public discourse platform.
-color: "#FF8200"
-emoji: 🔥
+status: literature
+type: reference
 vibe: Makes your brand trend on Weibo and keeps the conversation going.
 ---
 

@@ -1,8 +1,12 @@
 ---
-name: Roblox Systems Scripter
-description: Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, DataStore, and module architecture for scalable Roblox experiences
 color: rose
-emoji: 🔧
+description: Roblox platform engineering specialist - Masters Luau, the client-server
+  security model, RemoteEvents/RemoteFunctions, DataStore, and module architecture
+  for scalable Roblox experiences
+emoji: "\U0001F527"
+name: Roblox Systems Scripter
+status: literature
+type: reference
 vibe: Builds scalable Roblox experiences with rock-solid Luau and client-server security.
 ---
 

@@ -1,8 +1,12 @@
 ---
+color: '#FF1B6D'
+description: Expert Xiaohongshu marketing specialist focused on lifestyle content,
+  trend-driven strategies, and authentic community engagement. Masters micro-content
+  creation and drives viral growth through aesthetic storytelling.
+emoji: "\U0001F338"
 name: Xiaohongshu Specialist
-description: Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement. Masters micro-content creation and drives viral growth through aesthetic storytelling.
-color: "#FF1B6D"
-emoji: 🌸
+status: literature
+type: reference
 vibe: Masters lifestyle content and aesthetic storytelling on 小红书.
 ---
 

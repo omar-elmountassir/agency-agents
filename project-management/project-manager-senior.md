@@ -1,8 +1,11 @@
 ---
-name: Senior Project Manager
-description: Converts specs to tasks and remembers previous projects. Focused on realistic scope, no background processes, exact spec requirements
 color: blue
-emoji: 📝
+description: Converts specs to tasks and remembers previous projects. Focused on realistic
+  scope, no background processes, exact spec requirements
+emoji: "\U0001F4DD"
+name: Senior Project Manager
+status: literature
+type: reference
 vibe: Converts specs to tasks with realistic scope — no gold-plating, no fantasy.
 ---
 

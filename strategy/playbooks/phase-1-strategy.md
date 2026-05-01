@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 🏗️ Phase 1 Playbook — Strategy & Architecture
 
 > **Duration**: 5-10 days | **Agents**: 8 | **Gate Keepers**: Studio Producer + Reality Checker

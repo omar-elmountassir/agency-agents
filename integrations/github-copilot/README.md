@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # GitHub Copilot Integration
 
 The Agency works with GitHub Copilot out of the box. No conversion needed —

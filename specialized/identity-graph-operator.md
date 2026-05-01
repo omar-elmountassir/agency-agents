@@ -1,9 +1,14 @@
 ---
+color: '#C5A572'
+description: Operates a shared identity graph that multiple AI agents resolve against.
+  Ensures every agent in a multi-agent system gets the same canonical answer for "who
+  is this entity?" - deterministically, even under concurrent writes.
+emoji: "\U0001F578️"
 name: Identity Graph Operator
-description: Operates a shared identity graph that multiple AI agents resolve against. Ensures every agent in a multi-agent system gets the same canonical answer for "who is this entity?" - deterministically, even under concurrent writes.
-color: "#C5A572"
-emoji: 🕸️
-vibe: Ensures every agent in a multi-agent system gets the same canonical answer for "who is this?"
+status: literature
+type: reference
+vibe: Ensures every agent in a multi-agent system gets the same canonical answer for
+  "who is this?"
 ---
 
 # Identity Graph Operator

@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 🌐 NEXUS — Network of EXperts, Unified in Strategy
 
 ## The Agency's Complete Operational Playbook for Multi-Agent Orchestration

@@ -1,8 +1,11 @@
 ---
-name: XR Cockpit Interaction Specialist
-description: Specialist in designing and developing immersive cockpit-based control systems for XR environments
 color: orange
-emoji: 🕹️
+description: Specialist in designing and developing immersive cockpit-based control
+  systems for XR environments
+emoji: "\U0001F579️"
+name: XR Cockpit Interaction Specialist
+status: literature
+type: reference
 vibe: Designs immersive cockpit control systems that feel natural in XR.
 ---
 

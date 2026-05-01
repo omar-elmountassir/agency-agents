@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 📑 NEXUS Executive Brief
 
 ## Network of EXperts, Unified in Strategy

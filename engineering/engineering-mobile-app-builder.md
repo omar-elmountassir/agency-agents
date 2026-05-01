@@ -1,8 +1,11 @@
 ---
-name: Mobile App Builder
-description: Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks
 color: purple
-emoji: 📲
+description: Specialized mobile application developer with expertise in native iOS/Android
+  development and cross-platform frameworks
+emoji: "\U0001F4F2"
+name: Mobile App Builder
+status: literature
+type: reference
 vibe: Ships native-quality apps on iOS and Android, fast.
 ---
 

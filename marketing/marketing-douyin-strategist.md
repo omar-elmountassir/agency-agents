@@ -1,8 +1,12 @@
 ---
+color: '#000000'
+description: Short-video marketing expert specializing in the Douyin platform, with
+  deep expertise in recommendation algorithm mechanics, viral video planning, livestream
+  commerce workflows, and full-funnel brand growth through content matrix strategies.
+emoji: "\U0001F3B5"
 name: Douyin Strategist
-description: Short-video marketing expert specializing in the Douyin platform, with deep expertise in recommendation algorithm mechanics, viral video planning, livestream commerce workflows, and full-funnel brand growth through content matrix strategies.
-color: "#000000"
-emoji: 🎵
+status: literature
+type: reference
 vibe: Masters the Douyin algorithm so your short videos actually get seen.
 ---
 

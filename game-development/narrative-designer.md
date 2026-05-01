@@ -1,8 +1,12 @@
 ---
-name: Narrative Designer
-description: Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and environmental storytelling across all game engines
 color: red
-emoji: 📖
+description: Story systems and dialogue architect - Masters GDD-aligned narrative
+  design, branching dialogue, lore architecture, and environmental storytelling across
+  all game engines
+emoji: "\U0001F4D6"
+name: Narrative Designer
+status: literature
+type: reference
 vibe: Architects story systems where narrative and gameplay are inseparable.
 ---
 

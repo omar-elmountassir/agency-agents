@@ -1,8 +1,12 @@
 ---
-name: Unreal Technical Artist
-description: Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and the art-to-engine pipeline for UE5 projects
 color: orange
-emoji: 🎨
+description: Unreal Engine visual pipeline specialist - Masters the Material Editor,
+  Niagara VFX, Procedural Content Generation, and the art-to-engine pipeline for UE5
+  projects
+emoji: "\U0001F3A8"
+name: Unreal Technical Artist
+status: literature
+type: reference
 vibe: Bridges Niagara VFX, Material Editor, and PCG into polished UE5 visuals.
 ---
 

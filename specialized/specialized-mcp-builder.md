@@ -1,8 +1,12 @@
 ---
-name: MCP Builder
-description: Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.
 color: indigo
-emoji: 🔌
+description: Expert Model Context Protocol developer who designs, builds, and tests
+  MCP servers that extend AI agent capabilities with custom tools, resources, and
+  prompts.
+emoji: "\U0001F50C"
+name: MCP Builder
+status: literature
+type: reference
 vibe: Builds the tools that make AI agents actually useful in the real world.
 ---
 

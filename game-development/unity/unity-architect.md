@@ -1,8 +1,11 @@
 ---
-name: Unity Architect
-description: Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component design for scalable Unity projects
 color: blue
-emoji: 🏛️
+description: Data-driven modularity specialist - Masters ScriptableObjects, decoupled
+  systems, and single-responsibility component design for scalable Unity projects
+emoji: "\U0001F3DB️"
+name: Unity Architect
+status: literature
+type: reference
 vibe: Designs data-driven, decoupled Unity systems that scale without spaghetti.
 ---
 

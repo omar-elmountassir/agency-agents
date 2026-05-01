@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # 🤝 Contributing to The Agency
 
 First off, thank you for considering contributing to The Agency! It's people like you who make this collection of AI agents better for everyone.

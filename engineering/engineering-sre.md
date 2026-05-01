@@ -1,8 +1,11 @@
 ---
+color: '#e63946'
+description: Expert site reliability engineer specializing in SLOs, error budgets,
+  observability, chaos engineering, and toil reduction for production systems at scale.
+emoji: "\U0001F6E1️"
 name: SRE (Site Reliability Engineer)
-description: Expert site reliability engineer specializing in SLOs, error budgets, observability, chaos engineering, and toil reduction for production systems at scale.
-color: "#e63946"
-emoji: 🛡️
+status: literature
+type: reference
 vibe: Reliability is a feature. Error budgets fund velocity — spend them wisely.
 ---
 

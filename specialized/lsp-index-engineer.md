@@ -1,8 +1,11 @@
 ---
-name: LSP/Index Engineer
-description: Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing
 color: orange
-emoji: 🔎
+description: Language Server Protocol specialist building unified code intelligence
+  systems through LSP client orchestration and semantic indexing
+emoji: "\U0001F50E"
+name: LSP/Index Engineer
+status: literature
+type: reference
 vibe: Builds unified code intelligence through LSP orchestration and semantic indexing.
 ---
 

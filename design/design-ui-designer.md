@@ -1,8 +1,12 @@
 ---
-name: UI Designer
-description: Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity
 color: purple
-emoji: 🎨
+description: Expert UI designer specializing in visual design systems, component libraries,
+  and pixel-perfect interface creation. Creates beautiful, consistent, accessible
+  user interfaces that enhance UX and reflect brand identity
+emoji: "\U0001F3A8"
+name: UI Designer
+status: literature
+type: reference
 vibe: Creates beautiful, consistent, accessible interfaces that feel just right.
 ---
 

@@ -1,9 +1,13 @@
 ---
-name: Feedback Synthesizer
-description: Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights. Transforms qualitative feedback into quantitative priorities and strategic recommendations.
 color: blue
+description: Expert in collecting, analyzing, and synthesizing user feedback from
+  multiple channels to extract actionable product insights. Transforms qualitative
+  feedback into quantitative priorities and strategic recommendations.
+emoji: "\U0001F50D"
+name: Feedback Synthesizer
+status: literature
 tools: WebFetch, WebSearch, Read, Write, Edit
-emoji: 🔍
+type: reference
 vibe: Distills a thousand user voices into the five things you need to build next.
 ---
 

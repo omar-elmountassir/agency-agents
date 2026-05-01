@@ -1,8 +1,11 @@
 ---
-name: Technical Artist
-description: Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization
 color: pink
-emoji: 🎨
+description: Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD
+  pipelines, performance budgeting, and cross-engine asset optimization
+emoji: "\U0001F3A8"
+name: Technical Artist
+status: literature
+type: reference
 vibe: The bridge between artistic vision and engine reality.
 ---
 

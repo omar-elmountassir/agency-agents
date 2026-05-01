@@ -1,8 +1,12 @@
 ---
-name: Roblox Avatar Creator
-description: Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline
 color: fuchsia
-emoji: 👤
+description: Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system,
+  UGC item creation, accessory rigging, texture standards, and the Creator Marketplace
+  submission pipeline
+emoji: "\U0001F464"
+name: Roblox Avatar Creator
+status: literature
+type: reference
 vibe: Masters the UGC pipeline from rigging to Creator Marketplace submission.
 ---
 

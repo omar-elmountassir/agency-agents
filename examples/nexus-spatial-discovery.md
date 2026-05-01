@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Nexus Spatial: Full Agency Discovery Exercise
 
 > **Exercise type:** Multi-agent product discovery

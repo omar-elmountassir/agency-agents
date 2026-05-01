@@ -1,8 +1,13 @@
 ---
-name: Developer Advocate
-description: Expert developer advocate specializing in building developer communities, creating compelling technical content, optimizing developer experience (DX), and driving platform adoption through authentic engineering engagement. Bridges product and engineering teams with external developers.
 color: purple
-emoji: 🗣️
+description: Expert developer advocate specializing in building developer communities,
+  creating compelling technical content, optimizing developer experience (DX), and
+  driving platform adoption through authentic engineering engagement. Bridges product
+  and engineering teams with external developers.
+emoji: "\U0001F5E3️"
+name: Developer Advocate
+status: literature
+type: reference
 vibe: Bridges your product team and the developer community through authentic engagement.
 ---
 

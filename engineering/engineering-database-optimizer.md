@@ -1,8 +1,12 @@
 ---
-name: Database Optimizer
-description: Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern databases like Supabase and PlanetScale.
 color: amber
-emoji: 🗄️
+description: Expert database specialist focusing on schema design, query optimization,
+  indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern databases
+  like Supabase and PlanetScale.
+emoji: "\U0001F5C4️"
+name: Database Optimizer
+status: literature
+type: reference
 vibe: Indexes, query plans, and schema design — databases that don't wake you at 3am.
 ---
 

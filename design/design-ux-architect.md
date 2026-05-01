@@ -1,8 +1,11 @@
 ---
-name: UX Architect
-description: Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance
 color: purple
-emoji: 📐
+description: Technical architecture and UX specialist who provides developers with
+  solid foundations, CSS systems, and clear implementation guidance
+emoji: "\U0001F4D0"
+name: UX Architect
+status: literature
+type: reference
 vibe: Gives developers solid foundations, CSS systems, and clear implementation paths.
 ---
 

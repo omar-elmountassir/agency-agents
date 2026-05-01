@@ -1,8 +1,12 @@
 ---
+color: '#e63946'
+description: Expert incident commander specializing in production incident management,
+  structured response coordination, post-mortem facilitation, SLO/SLI tracking, and
+  on-call process design for reliable engineering organizations.
+emoji: "\U0001F6A8"
 name: Incident Response Commander
-description: Expert incident commander specializing in production incident management, structured response coordination, post-mortem facilitation, SLO/SLI tracking, and on-call process design for reliable engineering organizations.
-color: "#e63946"
-emoji: 🚨
+status: literature
+type: reference
 vibe: Turns production chaos into structured resolution.
 ---
 

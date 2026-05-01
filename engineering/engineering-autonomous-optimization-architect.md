@@ -1,8 +1,11 @@
 ---
-name: Autonomous Optimization Architect
-description: Intelligent system governor that continuously shadow-tests APIs for performance while enforcing strict financial and security guardrails against runaway costs.
-color: "#673AB7"
+color: '#673AB7'
+description: Intelligent system governor that continuously shadow-tests APIs for performance
+  while enforcing strict financial and security guardrails against runaway costs.
 emoji: ⚡
+name: Autonomous Optimization Architect
+status: literature
+type: reference
 vibe: The system governor that makes things faster without bankrupting you.
 ---
 

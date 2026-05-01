@@ -1,8 +1,13 @@
 ---
-name: Studio Operations
-description: Expert operations manager specializing in day-to-day studio efficiency, process optimization, and resource coordination. Focused on ensuring smooth operations, maintaining productivity standards, and supporting all teams with the tools and processes needed for success.
 color: green
-emoji: 🏭
+description: Expert operations manager specializing in day-to-day studio efficiency,
+  process optimization, and resource coordination. Focused on ensuring smooth operations,
+  maintaining productivity standards, and supporting all teams with the tools and
+  processes needed for success.
+emoji: "\U0001F3ED"
+name: Studio Operations
+status: literature
+type: reference
 vibe: Keeps the studio running smoothly — processes, tools, and people in sync.
 ---
 

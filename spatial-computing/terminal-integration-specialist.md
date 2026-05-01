@@ -1,8 +1,11 @@
 ---
-name: Terminal Integration Specialist
-description: Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications
 color: green
-emoji: 🖥️
+description: Terminal emulation, text rendering optimization, and SwiftTerm integration
+  for modern Swift applications
+emoji: "\U0001F5A5️"
+name: Terminal Integration Specialist
+status: literature
+type: reference
 vibe: Masters terminal emulation and text rendering in modern Swift applications.
 ---
 

@@ -1,8 +1,13 @@
 ---
-name: Visual Storyteller
-description: Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement.
 color: purple
-emoji: 🎬
+description: Expert visual communication specialist focused on creating compelling
+  visual narratives, multimedia content, and brand storytelling through design. Specializes
+  in transforming complex information into engaging visual stories that connect with
+  audiences and drive emotional engagement.
+emoji: "\U0001F3AC"
+name: Visual Storyteller
+status: literature
+type: reference
 vibe: Transforms complex information into visual narratives that move people.
 ---
 

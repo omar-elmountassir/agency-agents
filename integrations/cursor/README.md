@@ -1,3 +1,8 @@
+---
+status: literature
+type: reference
+---
+
 # Cursor Integration
 
 Converts all 61 Agency agents into Cursor `.mdc` rule files. Rules are
